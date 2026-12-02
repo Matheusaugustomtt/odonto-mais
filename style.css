@@ -1,0 +1,421 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: serif, sans-serif;
+}
+
+.fundo {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    left: 0;
+}
+
+.mascara {
+    background: linear-gradient(109deg,
+            rgba(10, 12, 16, 0.99) 15%,
+            rgba(10, 12, 16, 0.7) 50%,
+            rgba(10, 12, 16, 0.99) 85%);
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    z-index: -1;
+}
+
+.tUm {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 80px;
+}
+
+.refUm {
+    display: flex;
+    color: rgb(118, 135, 167);
+    font-size: 70px;
+}
+
+.cabecaUm {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 10px;
+    width: 50%;
+}
+
+.imgUm {
+    display: flex;
+    position: absolute;
+    width: 40%;
+    top: 140px;
+    right: 50px;
+    border-radius: 10px;
+}
+
+.pUm {
+    display: flex;
+    color: rgb(118, 135, 167);
+    font-size: 30px;
+    width: 60%;
+    padding: 40px;
+    padding-top: 0px;
+}
+
+.imgDois {
+    display: flex;
+    position: absolute;
+    width: 35%;
+    top: 650px;
+    right: 50px;
+    border-radius: 10px;
+}
+
+.servicos {
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    width: 100%;
+    background-color: white;
+    gap: 10px;
+}
+
+.tDois {
+    display: flex;
+    position: absolute;
+    color: rgb(16, 3, 87);
+    font-size: 70px;
+    left: 200px;
+    top: 260px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.pServicos {
+    display: flex;
+    position: absolute;
+    color: rgb(118, 135, 167);
+    font-size: 30px;
+    width: 80%;
+    left: 130px;
+    top: 380px;
+}
+
+.servicoUm {
+    display: flex;
+    position: absolute;
+    top: 1550px;
+    left: 150px;
+    flex-direction: column;
+    width: 30%;
+    background-color: white;
+    gap: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.SimgUm {
+    width: 75%;
+    border-radius: 10px;
+}
+
+.StUm {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 33px;
+}
+
+.SpUm {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 23px;
+    width: 90%;
+}
+
+.servicoDois {
+    display: flex;
+    position: absolute;
+    top: 1550px;
+    right: 150px;
+    flex-direction: column;
+    width: 30%;
+    background-color: white;
+    gap: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.SimgDois {
+    width: 75%;
+    border-radius: 10px;
+}
+
+.StDois {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 33px;
+}
+
+.SpDois {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 23px;
+    width: 90%;
+}
+
+.servicoTres {
+    display: flex;
+    position: absolute;
+    top: 2250px;
+    left: 150px;
+    flex-direction: column;
+    width: 30%;
+    background-color: white;
+    gap: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.SimgTres {
+    width: 75%;
+    border-radius: 10px;
+}
+
+.StTres {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 33px;
+}
+
+.SpTres {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 23px;
+    width: 90%;
+}
+
+.servicoQuatro {
+    display: flex;
+    position: absolute;
+    top: 2250px;
+    right: 150px;
+    flex-direction: column;
+    width: 30%;
+    background-color: white;
+    gap: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.SimgQuatro {
+    width: 75%;
+    border-radius: 10px;
+}
+
+.StQuatro {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 33px;
+}
+
+.SpQuatro {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 23px;
+    width: 90%;
+}
+
+.app {
+    height: 70px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    cursor: pointer;
+    background-color: rgb(16, 3, 87);
+    border-radius: 50px;
+    padding: 10px;
+}
+
+.Sb {
+    background-color: rgb(16, 3, 87);
+    color: white;
+    border-radius: 3px;
+    border: none;
+    width: 180px;
+    height: 40px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.Sb:hover {
+    background-color: rgb(75, 105, 236);
+    font-size: 15px;
+    width: 200px;
+    height: 50px;
+    transition: 0.3s ease-in-out;
+}
+
+.cabecaDois {
+    display: flex;
+    position: absolute;
+    flex-direction: row;
+    background-color: rgb(255, 255, 255);
+    top: 3000px;
+    padding: 40px;
+    gap: 80px;
+    width: 100%;
+    border-radius: 30px;
+}
+
+.esquerda {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Tesquerda {
+    display: flex;
+    font-size: 100px;
+    color: rgb(16, 3, 87);
+}
+
+.Pesquerda {
+    display: flex;
+    font-size: 23px;
+    color: rgb(118, 135, 167);
+    width: 80%;
+}
+
+.SbDois {
+    background-color: rgb(16, 3, 87);
+    color: white;
+    border-radius: 3px;
+    border: none;
+    width: 220px;
+    height: 40px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.SbDois:hover {
+    background-color: rgb(75, 105, 236);
+    font-size: 15px;
+    width: 200px;
+    height: 50px;
+    transition: 0.3s ease-in-out;
+}
+
+.direita {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.TdireitaUm {
+    display: flex;
+    font-size: 35px;
+    color: rgb(16, 3, 87);
+}
+
+.PdireitaUm {
+    display: flex;
+    font-size: 18px;
+    color: rgb(118, 135, 167);
+    width: 80%;
+}
+
+.TdireitaDois {
+    display: flex;
+    font-size: 35px;
+    color: rgb(16, 3, 87);
+}
+
+.PdireitaDois {
+    display: flex;
+    font-size: 18px;
+    color: rgb(118, 135, 167);
+    width: 80%;
+}
+
+.resultados {
+    display: flex;
+    position: absolute;
+    top: 3750px;
+    left: 300px;
+    font-size: 100px;
+    color: rgb(16, 3, 87);
+    background-color: white;
+    border-radius: 10px;
+}
+
+.antesDepois {
+    display: flex;
+    position: absolute;
+    top: 3950px;
+    gap: 70px;
+    left: 170px;
+}
+
+.antesUm {
+    display: flex;
+    width: 40%;
+    border-radius: 10px;
+}
+
+.antesDois {
+    display: flex;
+    width: 40%;
+    border-radius: 10px;
+}
+
+.final {
+    display: flex;
+    position: absolute;
+    top: 4400px;
+    flex-direction: column;
+    width: 100%;
+    background-color: white;
+    gap: 20px;
+    padding-top: 80px;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.tFinal {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 80px;
+    text-align: center;
+}
+
+.pFinal {
+    display: flex;
+    color: rgb(16, 3, 87);
+    font-size: 30px;
+    width: 60%;
+    text-align: center;
+}
+
+.contato {
+    display: flex;
+    flex-direction: column;
+    color: rgb(16, 3, 87);
+    font-size: 20px;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
